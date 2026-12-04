@@ -1,0 +1,6 @@
+{
+  "name": "TPU Model Optimizer",
+  "description": "Edge-AI YOLO Model Quantization, Inspection, and Deployment Studio engineered for Sophon SG200X targets (Milk-V Duo S and Seeed Studio reCamera) using the TPU-MLIR toolchain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
