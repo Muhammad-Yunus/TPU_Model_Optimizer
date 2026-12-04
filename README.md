@@ -74,6 +74,8 @@
 │   └── code-export.png
 ├── public/
 │   └── ort/                           # Self-hosted ONNX Runtime Web WASM & MJS workers
+├── scripts/
+│   └── setup_wsl.sh                   # One-command WSL2 installer (Node, Docker, TPU-MLIR, Duo SDK)
 ├── src/
 │   ├── components/
 │   │   ├── views/
@@ -156,10 +158,16 @@
 - **Node.js `>= 20`** (`npm`)
 - Optional: a **Gemini API key** for the AI Design Assistant (`GEMINI_API_KEY`)
 
-### 1. Install Dependencies & Configure Environment
+### 1. One-Command WSL2 Setup (Recommended on Windows WSL2)
+Installs Node.js 22, build tools, npm packages, Docker + `sophgo/tpuc_dev`, and Milk-V Duo TDL-SDK repos (`duo-tdl-examples` & `duo-examples`):
 ```bash
 git clone <your-repo-url>
 cd <your-repo-dir>
+chmod +x scripts/setup_wsl.sh && ./scripts/setup_wsl.sh
+```
+
+Or install manually:
+```bash
 npm install
 ```
 
